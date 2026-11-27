@@ -1,4 +1,0 @@
-F:/mycode/gitcode/basicNote/CPlusPlus/learncmake/build/CMakeFiles/MyLib.dir
-F:/mycode/gitcode/basicNote/CPlusPlus/learncmake/build/CMakeFiles/MyApp.dir
-F:/mycode/gitcode/basicNote/CPlusPlus/learncmake/build/CMakeFiles/ALL_BUILD.dir
-F:/mycode/gitcode/basicNote/CPlusPlus/learncmake/build/CMakeFiles/ZERO_CHECK.dir
